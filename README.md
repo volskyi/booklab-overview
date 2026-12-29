@@ -3,8 +3,8 @@
 > **Source code is private** (live shop with payment credentials). This repository describes the product
 > and how it is built and run. **Live:** [booklabtienda.es](https://booklabtienda.es)
 
-**An online bookshop for the Ukrainian-speaking community in Spain: Ukrainian-language books, sold from
-Madrid, storefront in Spanish, Ukrainian and English.**
+**A Madrid bookshop with a physical store and an online shop, thousands of items, run on one digital
+ecosystem: storefront in Spanish, Ukrainian and English, back office for staff, and analytics.**
 
 ![OpenCart](https://img.shields.io/badge/OpenCart-4-23A1D1)
 ![PHP](https://img.shields.io/badge/PHP-8.3-777BB4)
@@ -58,5 +58,5 @@ a design system for the storefront skin.
 
 ## My role
 
-Owner and builder: migration from the previous shop version, all custom extensions, catalogue data
+Founder. I created the whole digital ecosystem: migration from the previous shop version, all custom extensions, catalogue data
 method, infrastructure, deploy and backup tooling, SEO and analytics setup.
